@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Помощь собакам из приюта</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="wrapper">
+    <<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="img/лого 1.svg" alt="Лапки в тепле">
+        </a>
+    </div>
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="news.html">Новости</a></li>
+            <li><a href="help.html">Ваша помощь</a></li>
+        </ul>   
+    </nav>
+</header>
+
+    <div class="hero container">
+        <div class="hero--info">
+            <h1>Каждый хвостик мечтает о доме!</h1>
+            <p>Наши маленькие друзья, которые однажды потеряли всё: дом, заботу, тепло рук и чувство безопасности. Но они не перестали верить человеку.Мы не просто помогаем собакам.Мы дарим надежду</p>
+        </div>
+        <img src="img/собачка главная.svg" alt="">
+        </div>
+    </div>
+    
+<!-- Секция 2: "Они просто хотят быть любимыми" -->
+<section class="image-text-section">
+    <div class="image-text-container">
+        <div class="images-stack-vertical">
+            <img src="img/собачка секция 2.svg" alt="Собака 1" class="image-top">
+    
+        </div>
+        
+        <div class="text-content">
+            <h2 class="section-title">Они просто хотят быть любимыми</h2>
+            <p class="description">
+                Одна спасенная собака — это не просто доброе дело. Это целая спасенная жизнь. 
+                Это взгляд, который снова становится счастливым. Это сердце, которое снова начинает верить.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Секция сбора средств -->
+    <section class="donation-section">
+        <div class="donation-container">
+            <div class="donation-content-center">
+                <h2 class="donation-title">Помогите нам<br>спасать жизни</h2>
+                <p class="donation-text">
+                    Даже небольшая сумма может спасти жизнь. Наши пожертвования идут на корм, 
+                    лекарства, лечение и стерилизацию. Вместе мы можем больше!
+                </p>
+
+                <!-- Статистика сбора -->
+                <div class="fundraiser-stats">
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <div class="stat-label">Собрано</div>
+                            <div class="stat-value" id="collected-amount">0 ₽</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Цель</div>
+                            <div class="stat-value" id="goal-amount">100 000 ₽</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Помогли</div>
+                            <div class="stat-value" id="donors-count">0</div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <div class="progress-text" id="progress-text">0%</div>
+                </div>
+
+                <!-- Кнопки сумм -->
+                <div class="donation-amounts">
+                    <button class="amount-btn" data-amount="500">500 ₽</button>
+                    <button class="amount-btn" data-amount="1000">1000 ₽</button>
+                    <button class="amount-btn" data-amount="2000">2000 ₽</button>
+                    <button class="amount-btn" data-amount="5000">5000 ₽</button>
+                </div>
+
+                <!-- Своя сумма -->
+                <div class="donation-input-group">
+                    <input type="number" id="custom-amount" placeholder="Своя сумма (₽)" min="10" step="100">
+                    <button id="donate-btn" class="donate-button">Помочь сейчас</button>
+                </div>
+
+                <!-- Последние пожертвования -->
+                <div class="recent-donations">
+                    <h3 class="recent-title">Последние помощники</h3>
+                    <div class="donations-list" id="donations-list">
+                        <div class="donation-item">
+                            <span class="donation-name">🌟 Аноним</span>
+                            <span class="donation-amount">+500 ₽</span>
+                            <span class="donation-date">только что</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно -->
+<div id="thankyou-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-icon">
+            <img src="img/лого 1.svg" alt="Собачка благодарит" class="modal-dog-image">
+        </div>
+        <h3 class="modal-title">Спасибо!</h3>
+        <p class="modal-message" id="modal-message"></p>
+        <button class="modal-close-btn">Закрыть</button>
+    </div>
+</div>
+<!-- Секция 3: "Мы в ответе" (голубой фон) -->
+<section class="responsible-section">
+    <div class="container">
+        <div class="responsible-content">
+            <h2 class="section-title">Мы в ответе за тех,<br>кого приручили</h2>
+            <div class="responsible-images">
+                
+                <img src="img/лого 1.svg" alt="logo">
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Подвал / Футер -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-content">
+            <!-- Email -->
+            <div class="footer-email">
+                <div class="email-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 6L12 13L2 6V4L12 11L22 4V6Z" fill="#96c1f8"/>
+                        <path d="M2 8V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V8L12 15L2 8Z" fill="#96c1f8"/>
+                    </svg>
+                </div>
+                <a href="mailto:LapkiVteple@gmail.com" class="email-link">LapkiVteple@gmail.com</a>
+            </div>
+
+            <!-- Социальные сети -->
+            <div class="footer-social">
+                <div class="social-icons">
+                    <!-- Telegram -->
+                    <div class="social-icon telegram">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 12C22 6.477 17.523 2 12 2S2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.087-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.853 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .86.331 1.781.745 2.281a.3.3 0 01.069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.526-2.29-1.148l-.623 2.373c-.225.868-.835 1.958-1.244 2.623.938.29 1.93.447 2.96.447 5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="#96c1f8"/>
+                        </svg>
+                    </div>
+                    
+             
+                    <!-- WhatsApp -->
+                    <div class="social-icon whatsapp">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.032 2.002c-5.514 0-10 4.486-10 10 0 1.79.474 3.538 1.375 5.07l-1.395 4.928 5.092-1.332c1.465.86 3.12 1.324 4.928 1.324 5.514 0 10-4.486 10-10s-4.486-10-10-10zm0 18c-1.634 0-3.218-.444-4.585-1.275l-.33-.196-3.023.79.807-2.93-.214-.35C4.27 15.193 3.79 13.65 3.79 12.002c0-4.58 3.66-8.32 8.242-8.32 4.58 0 8.32 3.74 8.32 8.32s-3.74 8.32-8.32 8.32zm4.995-6.23c-.275-.138-1.63-.805-1.882-.898-.252-.092-.436-.138-.62.138-.184.276-.714.898-.875 1.082-.16.184-.32.207-.595.069-.275-.138-1.162-.428-2.213-1.365-.818-.73-1.37-1.63-1.53-1.906-.16-.276-.017-.425.12-.563.123-.123.275-.32.413-.48.138-.16.184-.276.276-.46.092-.184.046-.345-.023-.483-.069-.138-.62-1.494-.85-2.046-.224-.538-.453-.465-.62-.474-.16-.01-.343-.01-.527-.01-.183 0-.48.069-.732.345-.252.276-.963.94-.963 2.293 0 1.353.985 2.66 1.122 2.844.138.184 1.94 2.96 4.7 4.15.657.284 1.17.453 1.57.58.66.21 1.26.18 1.735.11.53-.077 1.63-.666 1.86-1.31.23-.643.23-1.194.16-1.31-.07-.115-.23-.184-.505-.322z" fill="#4ecdc4"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="social-tag">
+                    <span class="tag-text">@lapkivteple</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Лапки в тепле. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+    <script src="js/script.js"></script>
+    <!-- В конце body перед закрывающим тегом -->
+<script src="js/script.js"></script>
+
+<script>
+// Ждем полной загрузки страницы
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // Получаем все элементы
+    const amountBtns = document.querySelectorAll('.amount-btn');
+    const customAmount = document.getElementById('custom-amount');
+    const donateBtn = document.getElementById('donate-btn');
+    const modal = document.getElementById('thankyou-modal');
+    const modalMessage = document.getElementById('modal-message');
+    const modalCloseBtn = document.querySelector('.modal-close-btn');
+    
+    // Элементы статистики
+    const collectedElement = document.getElementById('collected-amount');
+    const donorsCountElement = document.getElementById('donors-count');
+    const progressBar = document.getElementById('progress-bar');
+    const progressText = document.getElementById('progress-text');
+    const donationsList = document.getElementById('donations-list');
+    
+    // Проверка наличия элементов
+    console.log('Кнопок найдено:', amountBtns.length);
+    console.log('Кнопка donate:', donateBtn);
+    
+    // Переменные для хранения данных
+    let totalCollected = 0;
+    let donors = [];
+    let selectedAmount = null;
+    let goal = 100000;
+    
+    // Загрузка данных из localStorage
+    function loadData() {
+        const saved = localStorage.getItem('fundraiser_data');
+        if (saved) {
+            try {
+                const data = JSON.parse(saved);
+                totalCollected = data.totalCollected || 0;
+                donors = data.donors || [];
+            } catch(e) {}
+        }
+        updateUI();
+    }
+    
+    // Сохранение данных
+    function saveData() {
+        const data = {
+            totalCollected: totalCollected,
+            donors: donors
+        };
+        localStorage.setItem('fundraiser_data', JSON.stringify(data));
+    }
+    
+    // Форматирование числа
+    function formatNumber(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+    }
+    
+    // Получение времени
+    function getTimeAgo(timestamp) {
+        const seconds = Math.floor((Date.now() - timestamp) / 1000);
+        if (seconds < 60) return 'только что';
+        const minutes = Math.floor(seconds / 60);
+        if (minutes < 60) return minutes + ' мин. назад';
+        const hours = Math.floor(minutes / 60);
+        if (hours < 24) return hours + ' ч. назад';
+        const days = Math.floor(hours / 24);
+        return days + ' дн. назад';
+    }
+    
+    // Обновление интерфейса
+    function updateUI() {
+        // Обновляем сумму
+        if (collectedElement) {
+            collectedElement.textContent = formatNumber(totalCollected) + ' ₽';
+        }
+        
+        // Обновляем количество донаторов
+        if (donorsCountElement) {
+            donorsCountElement.textContent = donors.length;
+        }
+        
+        // Обновляем прогресс-бар
+        const percentage = Math.min(100, Math.floor((totalCollected / goal) * 100));
+        if (progressBar) {
+            progressBar.style.width = percentage + '%';
+        }
+        if (progressText) {
+            progressText.textContent = percentage + '%';
+        }
+        
+        // Обновляем список пожертвований
+        updateDonationsList();
+    }
+    
+    // Обновление списка
+    function updateDonationsList() {
+        if (!donationsList) return;
+        
+        donationsList.innerHTML = '';
+        
+        if (donors.length === 0) {
+            donationsList.innerHTML = '<div class="donation-item"><span class="donation-name"> Станьте первым!</span></div>';
+            return;
+        }
+        
+        // Показываем последние 10 пожертвований
+        const recentDonors = donors.slice(0, 10);
+        
+        recentDonors.forEach(donation => {
+            const item = document.createElement('div');
+            item.className = 'donation-item';
+            item.innerHTML = `
+                <span class="donation-name"> ${donation.name}</span>
+                <span class="donation-amount">+${formatNumber(donation.amount)} ₽</span>
+                <span class="donation-date">${getTimeAgo(donation.timestamp)}</span>
+            `;
+            donationsList.appendChild(item);
+        });
+    }
+    
+    // Добавление пожертвования
+    function addDonation(amount, name) {
+        totalCollected += amount;
+        
+        const donation = {
+            name: name,
+            amount: amount,
+            timestamp: Date.now()
+        };
+        
+        donors.unshift(donation);
+        
+        // Ограничиваем список
+        if (donors.length > 50) {
+            donors = donors.slice(0, 50);
+        }
+        
+        saveData();
+        updateUI();
+    }
+    
+    // Показ модального окна
+    function showModal(amount) {
+        if (!modal || !modalMessage) return;
+        
+        const formattedAmount = formatNumber(amount);
+        modalMessage.innerHTML = `За <strong>${formattedAmount} ₽</strong>, мы ценим вашу заботу и любовь <span style="color: #ff6b9d; font-size: 20px;">❤️</span><br><br>Спасибо, что помогаете бездомным собакам!`;
+        modal.style.display = 'flex';
+        
+        // Конфетти эффект
+        createConfetti();
+    }
+    
+    // Закрытие модального окна
+    function closeModal() {
+        if (modal) {
+            modal.style.display = 'none';
+        }
+    }
+    
+    // Эффект конфетти
+    function createConfetti() {
+        const colors = ['#ff6b6b', '#ffb347', '#4ecdc4', '#DFECF2', '#ff6b9d'];
+        for (let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.style.cssText = `
+                position: fixed;
+                width: 8px;
+                height: 8px;
+                background: ${colors[Math.floor(Math.random() * colors.length)]};
+                left: ${Math.random() * 100}%;
+                top: -10px;
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: 1001;
+                animation: fall ${Math.random() * 2 + 2}s linear forwards;
+            `;
+            document.body.appendChild(confetti);
+            setTimeout(() => confetti.remove(), 3000);
+        }
+    }
+    
+    // ==== НАСТРОЙКА КНОПОК ====
+    
+    // 1. Кнопки с фиксированными суммами
+    if (amountBtns.length > 0) {
+        amountBtns.forEach(function(btn) {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                // Убираем активный класс у всех
+                amountBtns.forEach(function(b) {
+                    b.classList.remove('active');
+                });
+                // Добавляем активный класс текущей
+                this.classList.add('active');
+                // Запоминаем сумму
+                selectedAmount = parseInt(this.getAttribute('data-amount'));
+                // Очищаем поле ввода
+                if (customAmount) {
+                    customAmount.value = '';
+                }
+                console.log('Выбрана сумма:', selectedAmount);
+            });
+        });
+    }
+    
+    // 2. Поле ввода своей суммы
+    if (customAmount) {
+        customAmount.addEventListener('input', function() {
+            // Убираем активный класс с кнопок
+            amountBtns.forEach(function(b) {
+                b.classList.remove('active');
+            });
+            selectedAmount = null;
+        });
+    }
+    
+    // 3. Кнопка "Помочь сейчас"
+    if (donateBtn) {
+        donateBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            let amount = selectedAmount;
+            
+            // Если не выбрана кнопка, берем из поля ввода
+            if (!amount) {
+                const inputValue = parseInt(customAmount.value);
+                if (!isNaN(inputValue) && inputValue > 0) {
+                    amount = inputValue;
+                }
+            }
+            
+            // Проверка суммы
+            if (!amount || amount < 10) {
+                alert('Пожалуйста, выберите или введите сумму от 10 рублей');
+                return;
+            }
+            
+            // Генерация случайного имени
+            const names = ['Аноним'];
+            const randomName = names[Math.floor(Math.random() * names.length)];
+            
+            // Добавляем пожертвование
+            addDonation(amount, randomName);
+            
+            // Показываем модальное окно
+            showModal(amount);
+            
+            // Сброс формы
+            amountBtns.forEach(function(b) {
+                b.classList.remove('active');
+            });
+            if (customAmount) {
+                customAmount.value = '';
+            }
+            selectedAmount = null;
+            
+            console.log('Пожертвование на сумму:', amount, 'от', randomName);
+        });
+    }
+    
+    // 4. Закрытие модального окна
+    if (modalCloseBtn) {
+        modalCloseBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            closeModal();
+        });
+    }
+    
+    // Закрытие по клику вне окна
+    if (modal) {
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    }
+    
+    // Закрытие по ESC
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal && modal.style.display === 'flex') {
+            closeModal();
+        }
+    });
+    
+    // Загружаем сохраненные данные
+    loadData();
+    
+    // Добавляем стиль для анимации конфетти, если его нет
+    if (!document.querySelector('#confetti-style')) {
+        const style = document.createElement('style');
+        style.id = 'confetti-style';
+        style.textContent = `
+            @keyframes fall {
+                to {
+                    transform: translateY(100vh) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    }
+    
+    console.log('Скрипт загружен! Все кнопки активны.');
+});
+</script>
+
+
+
+    
+</body>
+</html>

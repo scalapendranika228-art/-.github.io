@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лапки в тепле - Новости</title>
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/лого 1.svg" alt="Лапки в тепле">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li class="active"><a href="news.html">Новости</a></li>
+                <li><a href="help.html">Ваша помощь</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- Секция: Наши спасенные друзья -->
+<section class="saved-friends-section">
+    <div class="saved-friends-container">
+        <h2 class="saved-friends-title">Наши спасенные друзья</h2>
+        <p class="saved-friends-subtitle">Каждая из этих собак обрела любящий дом и счастливую жизнь</p>
+        
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev-btn" id="prevBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18L9 12L15 6" stroke="#3E3731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            
+            <div class="carousel-container" id="carouselContainer">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Карточка 1 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/f02f5ffa66ffac3d4fe40dbbf80efe2d.jpg" alt="Спасенная собака Рекс">
+                        </div>
+                        <div class="card-info">
+                            <h3>Рекс</h3>
+                            <p>Найден на улице в феврале 2024. Сейчас живёт в любящей семье.</p>
+                            <span class="card-date">Обрел дом: март 2024</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка 2 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/c4f8b694e9550b9257852f01a287b0ef.jpg" alt="Спасенная собака Лаки">
+                        </div>
+                        <div class="card-info">
+                            <h3>Лаки</h3>
+                            <p>Был ранен и напуган. После лечения стал самым веселым псом!</p>
+                            <span class="card-date">Обрел дом: январь 2024</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка 3 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/1.jpg" alt="Спасенная собака Мира">
+                        </div>
+                        <div class="card-info">
+                            <h3>Мира</h3>
+                            <p>Скиталась по городу 2 месяца. Теперь живёт в тепле и заботе.</p>
+                            <span class="card-date">Обрел дом: декабрь 2023</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка 4 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/8ccf11d622aa7a6650b74662977ae1e8.jpg" alt="Спасенная собака Бим">
+                        </div>
+                        <div class="card-info">
+                            <h3>Бим</h3>
+                            <p>Пёс, которого бросили хозяева. Теперь он счастлив.</p>
+                            <span class="card-date">Обрел дом: ноябрь 2025</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка 5 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/8c4dc5b3463f57903fb567da7bd8bba2.jpg" alt="Спасенная собака Джек">
+                        </div>
+                        <div class="card-info">
+                            <h3>Джек</h3>
+                            <p>Найден с травмой лапы. Прошёл лечение и обрёл семью.</p>
+                            <span class="card-date">Обрел дом: октябрь 2023</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка 6 -->
+                    <div class="friend-card">
+                        <div class="friend-img">
+                            <img src="img/15f0ec0ca404950c89f7f546e39f97a2.jpg" alt="Мейси">
+                        </div>
+                        <div class="card-info">
+                            <h3>Зоя</h3>
+                            <p>Боялась людей, но поверила и теперь живёт в любви.</p>
+                            <span class="card-date">Обрел дом: сентябрь 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-btn next-btn" id="nextBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="#3E3731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Индикаторы (точки) -->
+        <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+</section>
+    
+
+    <footer class="footer">
+        <!-- такой же футер как на главной -->
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 6L12 13L2 6V4L12 11L22 4V6Z" fill="#96c1f8"/>
+                        <path d="M2 8V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V8L12 15L2 8Z" fill="#96c1f8"/>
+                    </svg>
+                    <a href="mailto:LapkiVteple@gmail.com" class="email-link">LapkiVteple@gmail.com</a>
+                </div>
+                <div class="social-icons">
+                    <div class="social-icon telegram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.087-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.853 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .86.331 1.781.745 2.281a.3.3 0 01.069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.526-2.29-1.148l-.623 2.373c-.225.868-.835 1.958-1.244 2.623.938.29 1.93.447 2.96.447 5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="#96c1f8"/></svg></div>
+                    
+                    <div class="social-icon whatsapp"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12.032 2.002c-5.514 0-10 4.486-10 10 0 1.79.474 3.538 1.375 5.07l-1.395 4.928 5.092-1.332c1.465.86 3.12 1.324 4.928 1.324 5.514 0 10-4.486 10-10s-4.486-10-10-10zm0 18c-1.634 0-3.218-.444-4.585-1.275l-.33-.196-3.023.79.807-2.93-.214-.35C4.27 15.193 3.79 13.65 3.79 12.002c0-4.58 3.66-8.32 8.242-8.32 4.58 0 8.32 3.74 8.32 8.32s-3.74 8.32-8.32 8.32zm4.995-6.23c-.275-.138-1.63-.805-1.882-.898-.252-.092-.436-.138-.62.138-.184.276-.714.898-.875 1.082-.16.184-.32.207-.595.069-.275-.138-1.162-.428-2.213-1.365-.818-.73-1.37-1.63-1.53-1.906-.16-.276-.017-.425.12-.563.123-.123.275-.32.413-.48.138-.16.184-.276.276-.46.092-.184.046-.345-.023-.483-.069-.138-.62-1.494-.85-2.046-.224-.538-.453-.465-.62-.474-.16-.01-.343-.01-.527-.01-.183 0-.48.069-.732.345-.252.276-.963.94-.963 2.293 0 1.353.985 2.66 1.122 2.844.138.184 1.94 2.96 4.7 4.15.657.284 1.17.453 1.57.58.66.21 1.26.18 1.735.11.53-.077 1.63-.666 1.86-1.31.23-.643.23-1.194.16-1.31-.07-.115-.23-.184-.505-.322z" fill="#4ecdc4"/></svg></div>
+                </div>
+                <div class="social-tag">@lapkivteple</div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Лапки в тепле. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Простая карусель
+document.addEventListener('DOMContentLoaded', function() {
+    const track = document.getElementById('carouselTrack');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const dotsContainer = document.getElementById('carouselDots');
+    
+    if (!track) return;
+    
+    const cards = document.querySelectorAll('.friend-card');
+    let currentIndex = 0;
+    let cardsPerView = window.innerWidth <= 768 ? 1 : window.innerWidth <= 992 ? 2 : 3;
+    let maxIndex = cards.length - cardsPerView;
+    
+    function updateCarousel() {
+        const cardWidth = cards[0].offsetWidth + 30;
+        track.style.transform = 'translateX(-' + (currentIndex * cardWidth) + 'px)';
+        
+        // Обновление точек
+        const dots = document.querySelectorAll('.dot');
+        for (let i = 0; i < dots.length; i++) {
+            if (i === currentIndex) {
+                dots[i].classList.add('active');
+            } else {
+                dots[i].classList.remove('active');
+            }
+        }
+    }
+    
+    function createDots() {
+        if (!dotsContainer) return;
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i <= maxIndex; i++) {
+            const dot = document.createElement('div');
+            dot.className = 'dot';
+            if (i === 0) dot.classList.add('active');
+            dot.onclick = (function(index) {
+                return function() {
+                    currentIndex = index;
+                    updateCarousel();
+                };
+            })(i);
+            dotsContainer.appendChild(dot);
+        }
+    }
+    
+    prevBtn.onclick = function() {
+        if (currentIndex > 0) {
+            currentIndex--;
+            updateCarousel();
+        }
+    };
+    
+    nextBtn.onclick = function() {
+        if (currentIndex < maxIndex) {
+            currentIndex++;
+            updateCarousel();
+        }
+    };
+    
+    createDots();
+});
+    </script>
